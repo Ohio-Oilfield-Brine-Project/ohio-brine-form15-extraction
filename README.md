@@ -134,11 +134,10 @@ If you use this notebook, please cite:
 
 ```bibtex
 @article{ohio_brine_form15_2026,
-  title   = {From public records to public health access: An AI-assisted workflow for mapping oilfield brine surface application to support community engagement in Ohio},
-  author  = {<Authors>},
-  journal = {<Journal>},
+  title   = {From state records to accessible public maps: An AI-assisted workflow for mapping oilfield brine surface application to support community engagement in Ohio},
+  author  = {Chang, Gregory C. and Duan, Yuehua and Salau, Oluwadamilola and Donovan, Celia P. and Quist, Arbor JL},
   year    = {2026},
-  note    = {Manuscript in preparation}
+  note    = {Manuscript submitted for publication}
 }
 ```
 
