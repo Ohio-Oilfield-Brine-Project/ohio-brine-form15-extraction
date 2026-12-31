@@ -1,4 +1,4 @@
-# ohio-oilfield-brine-workflow
+# ohio-brine-form15-extraction
 
 AI-assisted workflow for turning Ohio Department of Natural Resources (ODNR) Surface Application Annual Report (Form 15) PDFs into a map-ready dataset of oilfield brine road application.
 
